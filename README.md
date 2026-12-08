@@ -87,3 +87,9 @@ In this local sample, cached responses averaged about 52% faster than cache miss
 - The in-process `EventEmitter` has no durable queue: a crash/restart can lose pending reminders, while replay or retries can duplicate work without idempotency. Use a distributed queue such as BullMQ or RabbitMQ with durable jobs.
 - A `findOne` clash check followed by a separate `save` is not atomic; concurrent requests can both see an open slot and create a double booking.
 - Enforce active-slot uniqueness with a MongoDB partial unique compound index on `{ doctorId, date, timeSlot }` for non-cancelled statuses, alongside Redis and a durable queue, to support stateless service instances.
+
+## Submission screenshots and PDF
+
+Automated browser/build/backend evidence is saved in the ignored `screenshots/` directory. Import the ignored `thunder-collection_MediSlot.json` into Thunder Client, capture the 201, 409, and cache-header responses, and save them as `02_postman_201.png`, `03_postman_409.png`, and `05_cache_miss_hit.png`. Its prefilled patient bearer token expires after one hour; rerun `Login Patient` and replace the Authorization value if it expires. Save an optional Compass view as `07_mongodb_compass.png`.
+
+Once the required seven screenshots are present, run `node generate-report.js` to create `24CE113_SetB_Report.pdf` using Microsoft Edge headless printing. The generator lists any missing required images rather than silently producing an incomplete report.
