@@ -4,3 +4,7 @@ dist/
 .DS_Store
 auto-commit.js
 auto-commit.log
+screenshots/
+thunder-collection_MediSlot.json
+generate-report.js
+24CE113_SetB_Report.pdf
