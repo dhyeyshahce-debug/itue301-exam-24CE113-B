@@ -90,6 +90,6 @@ In this local sample, cached responses averaged about 52% faster than cache miss
 
 ## Submission screenshots and PDF
 
-Automated browser/build/backend evidence is saved in the ignored `screenshots/` directory. Import the ignored `thunder-collection_MediSlot.json` into Thunder Client, capture the 201, 409, and cache-header responses, and save them as `02_postman_201.png`, `03_postman_409.png`, and `05_cache_miss_hit.png`. Its prefilled patient bearer token expires after one hour; rerun `Login Patient` and replace the Authorization value if it expires. Save an optional Compass view as `07_mongodb_compass.png`.
+Automated browser/build/backend evidence is saved in the ignored `screenshots/` directory. `04a` and `06` are terminal-style renders of the actual build stdout and backend logs; `04b` records Chromium CDP Slow 3G emulation and the actual lazy-chunk network request. Import the ignored `thunder-collection_MediSlot.json` into Thunder Client, capture the 201, 409, and cache-header responses, and save them as `02_postman_201.png`, `03_postman_409.png`, and `05_cache_miss_hit.png`. Its prefilled patient bearer token expires after one hour; rerun `Login Patient` and replace the Authorization value if it expires. Save an optional Compass view as `07_mongodb_compass.png`.
 
 Once the required seven screenshots are present, run `node generate-report.js` to create `24CE113_SetB_Report.pdf` using Microsoft Edge headless printing. The generator lists any missing required images rather than silently producing an incomplete report.
