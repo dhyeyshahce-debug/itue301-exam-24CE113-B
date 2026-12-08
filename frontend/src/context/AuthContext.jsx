@@ -1,6 +1,5 @@
-import { createContext, useCallback, useMemo, useState } from 'react'
-
-export const AuthContext = createContext(null)
+import { useCallback, useMemo, useState } from 'react'
+import { AuthContext } from './authState'
 
 // Authentication state is mirrored in localStorage so a page refresh preserves the signed-in session.
 export function AuthProvider({ children }) {

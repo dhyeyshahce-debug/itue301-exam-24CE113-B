@@ -1,5 +1,5 @@
 import { useContext } from 'react'
-import { AuthContext } from './AuthContext'
+import { AuthContext } from './authState'
 
 // This hook keeps consumers type-simple and fails clearly if rendered outside the provider.
 export function useAuth() {
